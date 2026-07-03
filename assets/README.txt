@@ -1,0 +1,1 @@
+App icon & asset placeholders ready. Karena aplikasi ini menggunakan picsum.photos (network image) untuk semua gambar produk, folder assets lokal tidak wajib diisi gambar, tapi tetap disediakan untuk pengembangan custom image di masa depan.
